@@ -16,9 +16,9 @@
 | [**CakePHP REST API**](https://github.com/jeffersongoncalves/cakephp-rest-api) | `v1.2.1` | 24 | ⭐ 1 |
 | [**CakePHP Settings**](https://github.com/jeffersongoncalves/cakephp-settings) | `1.1.6` | 23 | ⭐ 1 |
 | [**CakePHP User Activity**](https://github.com/jeffersongoncalves/cakephp-user-activity) | `1.1.0` | 20 | ⭐ 1 |
-| [**CakePHP Utility**](https://github.com/jeffersongoncalves/cakephp-utility) | `6.0.0` | 45 | ⭐ 1 |
+| [**CakePHP Utility**](https://github.com/jeffersongoncalves/cakephp-utility) | `6.0.0` | 46 | ⭐ 1 |
 | [**CakePHP Utils**](https://github.com/jeffersongoncalves/cakephp-utils) | `3.0.0` | 20 | ⭐ 1 |
 
 ---
 
-<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-20. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>
+<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-21. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>
